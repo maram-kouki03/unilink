@@ -14,7 +14,10 @@
       "package": "tn.supcom.unilink",
       "adaptiveIcon": {
         "backgroundColor": "#141A4F"
-      }
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       "expo-router",
@@ -38,6 +41,16 @@
     ],
     "experiments": {
       "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "3b06d6b3-2c3f-4c9d-8e80-fe2f15437e34"
+      }
     }
   }
 }
