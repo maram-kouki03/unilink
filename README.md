@@ -17,12 +17,29 @@
 
 ## 🚀 Try the app
 
-| | Link |
-|---|---|
-| 📲 **Android APK (download and install)** | [Open the build page](https://expo.dev/accounts/maramkouki/projects/unilink/builds/eb81b84d-c36c-4cc9-87cb-5cd851eb4081) |
-| 🖥️ **Live API (health check)** | [unilink-l5l4.onrender.com/health](https://unilink-l5l4.onrender.com/health) |
+<table>
+<tr>
+<td align="center" width="260">
+<img src="docs/qr-apk.png" alt="QR code to download the Unilink APK" width="220"><br>
+<sub><b>Scan with your Android phone</b></sub>
+</td>
+<td>
 
-Open the APK link on an Android phone (or scan the QR code shown on that page), download the `.apk` file and install it. If Android asks, allow the installation from this source.
+### 📲 Android APK
+
+**Download and install:**
+https://expo.dev/accounts/maramkouki/projects/unilink/builds/eb81b84d-c36c-4cc9-87cb-5cd851eb4081
+
+### 🖥️ Live API
+
+**Health check:**
+https://unilink-l5l4.onrender.com/health
+
+</td>
+</tr>
+</table>
+
+Scan the QR code (or open the APK link) on an Android phone, download the `.apk` file and install it. If Android asks, allow the installation from this source.
 
 > ⏱️ The API runs on a free server: the very first request after a long idle time can take a few seconds. Opening the health-check link first wakes it up.
 
